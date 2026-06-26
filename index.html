@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonathan Jose Thomas | Portfolio</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <meta name="description" content="Portfolio of Jonathan Jose Thomas, an aspiring Full Stack Developer.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="navbar">
+        <div class="logo">JJ.</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="theme-toggle" id="theme-toggle">
+            <svg class="icon sun" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <svg class="icon moon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="container">
+            <div class="hero-content fade-in-up">
+                <p class="greeting">Hi, I'm</p>
+                <h1 class="title">Jonathan Jose Thomas</h1>
+                <p class="subtitle">Aspiring Full Stack Developer passionate about building robust applications.</p>
+                <div class="cta-group">
+                    <a href="#work" class="btn btn-primary">View My Work</a>
+                    <a href="resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Resume</a>
+                    <a href="#contact" class="btn btn-secondary">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="about" id="about">
+        <div class="container fade-in-up">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-image-container fade-in-up">
+                    <div class="profile-img-wrapper">
+                        <img src="profile.jpeg" alt="Jonathan Jose Thomas" class="profile-img">
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>I am an aspiring Full Stack Developer with knowledge of Java, React.js, SQL, and RESTful application development. I am experienced in building web applications and integrating frontend with backend systems through academic and internship projects.</p>
+                        <p>With a strong understanding of problem-solving and clean code principles, I hold a B.Tech in Computer Science from Providence College of Engineering.</p>
+                    </div>
+                    <div class="about-skills">
+                        <div class="skill-tag">Java</div>
+                        <div class="skill-tag">Python</div>
+                        <div class="skill-tag">SQL</div>
+                        <div class="skill-tag">JavaScript</div>
+                        <div class="skill-tag">React.js</div>
+                        <div class="skill-tag">HTML & CSS</div>
+                        <div class="skill-tag">Git</div>
+                        <div class="skill-tag">UI/UX Design</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="work" id="work">
+        <div class="container fade-in-up">
+            <h2 class="section-title">My Works</h2>
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <img src="ai_chatbot.webp" alt="AI Portfolio Assistant" class="project-img">
+                    <div class="project-info">
+                        <h3>AI Portfolio Assistant</h3>
+                        <p>An AI-powered personal chatbot using Groq API and Llama 3.1 to answer questions about my skills and experience.</p>
+                        <a href="https://github.com/buildwithJJ/ai-portfolio-assistant" class="project-link">View Project &rarr;</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <img src="budget_buddy.webp" alt="Budget Buddy" class="project-img">
+                    <div class="project-info">
+                        <h3>Budget Buddy</h3>
+                        <p>A Flutter-based personal finance management app for transaction tracking, budgeting, and actionable insights.</p>
+                        <a href="https://github.com/buildwithJJ/BudgetBuddy" class="project-link">View Project &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container fade-in-up">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="contact-text">I'm currently seeking an entry-level software development role. Feel free to reach out to me via email or phone at +91 9497899363!</p>
+            <a href="mailto:jonathanjosethomas@gmail.com" class="btn btn-primary btn-lg">Say Hello</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/buildwithJJ" aria-label="GitHub">GitHub</a>
+                <a href="https://www.linkedin.com/in/jonathan-jose-thomas-67781a240/" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+            <p>&copy; <span id="year"></span> Jonathan Jose Thomas. Built with intention.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
