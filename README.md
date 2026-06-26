@@ -4,7 +4,7 @@ A clean, elegant, and minimalistic personal portfolio website built to showcase 
 
 ## 🚀 Live Demo
 
-[View Live Portfolio Here](https://buildwithjj.github.io/jonathan-porfolio/) *(Note: update this link with your actual GitHub Pages URL)*
+[View Live Portfolio Here](https://buildwithjj.github.io/jonathan-porfolio/) 
 
 ## 🛠️ Built With
 
